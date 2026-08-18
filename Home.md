@@ -1,2 +1,3 @@
-[[English wiki|en/GstCamera class]]
-[[日本語Wiki|ja/GstCamera クラス]]
+[[English wiki|GstCamera class]]
+
+[[日本語Wiki|GstCamera クラス]]
