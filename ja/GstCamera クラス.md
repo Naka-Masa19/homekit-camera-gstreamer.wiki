@@ -13,14 +13,20 @@ HomeKitへ宣言する解像度一覧
 
 ***
 
-- GstCamera.pre_encoder_format (str | None)\
+- `GstCamera.pre_encoder_format` (`str | None`)\
 エンコーダーに入力するフォーマット
 
-- GstCamera.encoder_properties (dict | Gst.Structure | None)\
+- `GstCamera.encoder_properties` (`dict | Gst.Structure | None`)\
 エンコーダ要素に渡すプロパティ\
 (e.g.)
-    - GstCamera.encoder_properties = {“allow-frame-reordering”: False, “bitrate”: 4500}
-    - GstCamera.encoder_properties[“bitrate”] = 4000
+    - `GstCamera.encoder_properties = {“allow-frame-reordering”: False, “bitrate”: 4500}`
+    - `GstCamera.encoder_properties[“bitrate”] = 4000`
 
-- GstCamera.ignore_reconfig (bool)\
+- `GstCamera.snapshot_warmup_frames` (`int`)\
+スナップショット撮影時にスキップするフレーム数
+
+- `GstCamera.ignore_reconfig` (`bool`)\
 HomeKitからのストリーミング中のストリーム再設定を無視する
+
+- `GstCamera.ignore_h264_level` (`bool`)\
+HomeKitからのH.264のレベルの要求を無視する

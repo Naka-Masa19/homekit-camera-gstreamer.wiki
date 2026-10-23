@@ -24,5 +24,11 @@ GstCamera(source: str | Callable[[], Gst.Bin], options ...)
   - `GstCamera.encoder_properties = {"allow-frame-reordering": False, "bitrate": 4500}`
   - `GstCamera.encoder_properties["bitrate"] = 4000`
 
+- `GstCamera.snapshot_warmup_frames` (`int`)  
+  The number of frames to skip when taking a snapshot.
+
 - `GstCamera.ignore_reconfig` (`bool`)  
   Ignore stream reconfiguration requests from HomeKit while streaming.
+
+- `GstCamera.ignore_h264_level` (`bool`)  
+  Ignore H.264 level requirements from HomeKit.
