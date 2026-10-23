@@ -1,9 +1,9 @@
-GstCamera(source: str | Callable[[], Gst.Bin], options ...)
+`GstCamera(source: str | Callable[[], Gst.Bin], options ...)`
 
-- source  
+- `source`  
   When passing a callable as `source`, it must construct and return a separate, new element chain (`Gst.Bin`) on every call. Reusing the same instance causes an error because GStreamer attempts to reuse elements that have already been added to another pipeline.
 
-- options
+- `options`
   - `options["video"]["codec"]`  
     List only profiles and levels supported by the encoder.
   - `options["video"]["resolutions"]`  

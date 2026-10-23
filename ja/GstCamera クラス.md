@@ -1,12 +1,14 @@
-GstCamera(source: str | Callable[[], Gst.Bin], options ...)
-- source\
-sourceにcallableを渡す場合、呼び出すたびに独立した新しいエレメントチェーン（Gst.Bin）を構築して返す必要があります。同じインスタンスを使い回すと、既に別のパイプラインに追加されているエレメントを再利用しようとしてエラーになります。
-- options
-    - options[“video”][“codec”]\
+`GstCamera(source: str | Callable[[], Gst.Bin], options ...)`
+
+- `source`\
+`source`にcallableを渡す場合、呼び出すたびに独立した新しいエレメントチェーン（`Gst.Bin`）を構築して返す必要があります。同じインスタンスを使い回すと、既に別のパイプラインに追加されているエレメントを再利用しようとしてエラーになります。
+
+- `options`
+    - `options[“video”][“codec”]`\
 エンコーダーが対応するプロファイル/レベルのみを列挙してください。
-    - options[“video”][“resolutions”]\
+    - `options[“video”][“resolutions”]`\
 HomeKitへ宣言する解像度一覧
-    - options[“stream_count”]\
+    - `options[“stream_count”]`\
 マルチストリーミングの上限\
 ソースが排他的な場合は1にしてください。
 > カメラ設定を変更しても反映されない場合は、ホームアプリからアクセサリを一度削除して再登録してください。
